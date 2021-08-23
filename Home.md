@@ -94,9 +94,9 @@ This tutorial discuss how to set-up and use Gatsby 3.14.
       import {
          container,
          heading,
-         navLinks,         // .nav-links
-         navLinkItem,   // /nav-link-item
-      navLinkText     // .nav-link-text
+         navLinks,     // .nav-links
+         navLinkItem,  // /nav-link-item
+      navLinkText      // .nav-link-text
       } from './layout.module.css'
       ```
    - Use the imported CSS class names on parts of the component, using React's **className** prop.  
