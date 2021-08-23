@@ -6,7 +6,7 @@ This tutorial discuss how to set-up and use Gatsby 3.14.
 
 ## Content
 
-- [Requirements](@requirements)
+- [Requirements](#requirements)
 - [Gatsby CLI Installation](#gatsby-cli-installation)
 - [Create a new Gatsby Project](#create-a-new-gatsby-project)
 - [Create a Gatsby Website](#create-a-gatsby-website)
