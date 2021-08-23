@@ -393,5 +393,6 @@ Gatsby automatically creates routes for **Page Components** under /src/pages. Ad
 [[1]](https://www.howtographql.com/) - how to graphql  
 [[2]](https://www.gatsbyjs.com/docs/tutorial) - gatsby tutorial  
 [[3]](https://www.gatsbyjs.com/docs/how-to/) - how to guides  
-[[4]](https://www.gatsbyjs.com/docs/reference/) - reference guides
+[[4]](https://www.gatsbyjs.com/docs/reference/) - reference guides  
 [[5]](https://www.gatsbyjs.com/plugins) - gatsby plugins
+[[6]](https://trello.com/c/DRRQBZ6v) - notes
